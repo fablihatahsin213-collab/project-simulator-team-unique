@@ -1,1 +1,5 @@
 "# Implemented Features" 
+"## T-14: Add Registration Page" 
+"This feature includes a user registration form with validation and error handling." 
+"**Status: Implemented**" 
+"" 
